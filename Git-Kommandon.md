@@ -11,4 +11,4 @@
 
 * git branch BRANCHNAMN - Skapa en ny gren
 * git checkout BRANCHNAMN - Välj en aktiv gren
-* git merge BRANCHNAMN - Kör merge från BRANCHNAMN till den aktuella grenen
+* git merge BRANCHNAMN - Kör merge från BRANCHNAMN och slå ihop till den aktuella grenen
